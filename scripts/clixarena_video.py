@@ -943,6 +943,19 @@ def main():
         stage = 'output filename validation'
         output_name = output_filename(os.getenv('OUTPUT_NAME', 'CLIXARENA.mp4'))
         overlay_name = os.getenv('OVERLAY_NAME', '').strip() or output_name[:-4]
+        job_id = os.getenv('PORTAL_JOB_ID', '').strip()
+        if job_id and Path(f'.clixarena/jobs/{job_id}.json').is_file():
+            try:
+                pmeta = json.loads(Path(f'.clixarena/jobs/{job_id}.json').read_text(encoding='utf-8'))
+                for secret_val in (pmeta.get('real_output_name'), pmeta.get('real_overlay_name'), pmeta.get('real_tmdb_url')):
+                    if secret_val:
+                        mask(str(secret_val))
+                if pmeta.get('real_overlay_name'):
+                    overlay_name = str(pmeta['real_overlay_name']).strip()
+                if pmeta.get('real_tmdb_url') and not os.getenv('TMDB_URL', '').strip():
+                    os.environ['TMDB_URL'] = str(pmeta['real_tmdb_url']).strip()
+            except Exception:
+                pass
         if len(overlay_name.encode('utf-8')) > 500 or re.search(r'[\x00-\x1f\x7f]', overlay_name):
             raise ValueError('Invalid display title')
         if method == 'transfer':
