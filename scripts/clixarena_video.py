@@ -712,8 +712,12 @@ def external_subtitle_mapping(root=None):
     return {'subtitle_url': url, 'subtitle_language': asset['language'], 'subtitle_format': 'srt'}
 
 
-def merge_mapping(rows, identity, file_id, provider='vk', quality_ids=None):
-    return merge_provider_mapping(rows,identity,file_id,provider,quality_ids=quality_ids)
+def merge_mapping(rows, identity, file_id, provider='vk', access_hash="", owner_id="", video_id="", quality_ids=None):
+    if isinstance(quality_ids, dict):
+        access_hash = access_hash or quality_ids.get('access_hash', '')
+        owner_id = owner_id or quality_ids.get('owner_id', '')
+        video_id = video_id or quality_ids.get('video_id', '')
+    return merge_provider_mapping(rows, identity, file_id, provider, access_hash=access_hash, owner_id=owner_id, video_id=video_id)
 
 
 def mapping_password():
