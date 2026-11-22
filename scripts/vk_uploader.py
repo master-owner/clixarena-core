@@ -119,6 +119,7 @@ class VKUploader:
 
         cmd = [
             "curl", "-sS",
+            "-w", "\n%{http_code}",
             "-H", "Expect:",
             "-H", f"User-Agent: {USER_AGENT}",
             "--http1.1",
@@ -126,7 +127,7 @@ class VKUploader:
             "--connect-timeout", "20",
             "--speed-time", "30",
             "--speed-limit", "500000",
-            "--max-time", "420",
+            "--max-time", "1200",
             "-F", f"video_file=@{file_path};filename={filename};type=video/mp4",
             upload_url
         ]
@@ -137,14 +138,25 @@ class VKUploader:
             err_msg = proc.stderr.strip() if proc.stderr else f"Exit code {proc.returncode}"
             raise RuntimeError(f"Native curl upload failed after {elapsed:.1f}s: {err_msg}")
 
-        raw_res = proc.stdout.strip()
-        speed_mbps = (file_size_mb / elapsed) if elapsed > 0 else 0
-        print(f"[+] Native curl upload to VK completed in {elapsed:.1f}s ({speed_mbps:.2f} MB/s)!")
+        stdout_lines = proc.stdout.rstrip().rsplit("\n", 1)
+        raw_res = stdout_lines[0].strip() if len(stdout_lines) == 2 else proc.stdout.strip()
+        http_code = int(stdout_lines[1].strip()) if len(stdout_lines) == 2 and stdout_lines[1].strip().isdigit() else 0
+
+        if http_code >= 400 or http_code == 0:
+            raise RuntimeError(f"VK upload server returned HTTP {http_code} after {elapsed:.1f}s: {raw_res[:300]}")
 
         try:
-            return json.loads(raw_res)
+            parsed = json.loads(raw_res) if raw_res else {}
         except Exception:
-            return {"raw": raw_res}
+            parsed = {"raw": raw_res}
+
+        if isinstance(parsed, dict) and "error" in parsed:
+            raise RuntimeError(f"VK upload server returned error after {elapsed:.1f}s: {parsed['error']}")
+
+        speed_mbps = (file_size_mb / elapsed) if elapsed > 0 else 0
+        print(f"[+] Native curl upload to VK completed in {elapsed:.1f}s ({speed_mbps:.2f} MB/s, HTTP {http_code})!")
+        print(f"[*] VK upload server response: {json.dumps(parsed)[:300]}")
+        return parsed
 
     def upload_video(self, file_path: str, title: str, description: str = "", max_retries: int = 4) -> Dict[str, Any]:
         """
