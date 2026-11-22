@@ -84,13 +84,13 @@ def prepare(destination, streams, audio_map, duration, options, language='eng', 
     tier = standard_height(stream) if method=='soft' else options.get('height') if method=='burn' else None
     width,height=video_dimensions(stream,tier)
     cw,ch=fitted_dimensions(stream,width,height)
-    print(f'Preparing {method} for up to four runners: {width} x {height}, CRF {options["crf"]}, preset {options["preset"]}',flush=True)
+    print(f'Preparing {method} for up to eight runners: {width} x {height}, CRF {options["crf"]}, preset {options["preset"]}',flush=True)
     ff('-i',source,'-map','0:v:0','-an','-sn','-dn','-map_metadata','-1','-c:v','copy','-t',duration,
-       '-f','segment','-segment_times',','.join(str(duration*i/4) for i in (1,2,3)),
+       '-f','segment','-segment_times',','.join(str(duration*i/8) for i in range(1,8)),
        '-segment_list',root/'segments.csv','-reset_timestamps',1,root/'part-%02d.mkv',
        label='Splitting video without re-encoding',duration=duration)
     parts=sorted(root.glob('part-*.mkv'))
-    if not 1<=len(parts)<=4: raise RuntimeError('No safe video chunk boundaries')
+    if not 1<=len(parts)<=8: raise RuntimeError('No safe video chunk boundaries')
     # Full packet validation belongs to workers, where it overlaps other workers.
     # Preparation only needs each chunk's timestamp metadata.
     infos=[info(path,count=False) for path in parts]
@@ -150,7 +150,7 @@ def prepare(destination, streams, audio_map, duration, options, language='eng', 
 
 def manifest():
     data = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
-    if data['version'] != 1 or not 1 <= data['count'] <= 4 or data['language'] not in ('sin','eng') or data.get('method','soft') not in ('burn','soft','transfer'):
+    if data['version'] != 1 or not 1 <= data['count'] <= 8 or data['language'] not in ('sin','eng') or data.get('method','soft') not in ('burn','soft','transfer'):
         raise ValueError('Invalid parallel manifest')
     if data['preset'] not in ('fast','veryfast','superfast','ultrafast') or not 0 <= data['crf'] <= 51:
         raise ValueError('Invalid parallel encoder settings')
@@ -315,7 +315,7 @@ def merge():
         raise RuntimeError('Final media validation failed. Upload was not started')
     preview=Path('preview');preview.mkdir(exist_ok=True)
     if method=='soft':shutil.copyfile(ROOT/'subtitle.srt',preview/'subtitle.srt')
-    print('Four-runner MP4 validation passed',flush=True)
+    print('Eight-runner MP4 validation passed',flush=True)
     if os.getenv('SAMPLE_ONLY','false').lower()=='true':
         shutil.copyfile('clixarena.mp4',preview/'sample.mp4')
         return
