@@ -1,1 +1,1 @@
-{"job":"a3e470da56c6474fbc07e8b12401436f","run_id":"45138751147","status":"selected","tracks":[{"index":0,"language":"hin","channels":6,"codec":"eac3"},{"index":1,"language":"hin","channels":2,"codec":"aac"}],"expires_at":1795423089,"selected":1}
+{"job": "a3e470da56c6474fbc07e8b12401436f", "run_id": "45138751147", "status": "encoding", "tracks": [{"index": 0, "language": "hin", "channels": 6, "codec": "eac3"}, {"index": 1, "language": "hin", "channels": 2, "codec": "aac"}], "expires_at": 1795423089, "selected": 1}
