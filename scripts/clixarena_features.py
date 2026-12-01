@@ -270,7 +270,7 @@ def filter_graph(width, height, options, logo_size=None):
     if options.get('subtitle_enabled', True):
         base += 'ass=subtitles.ass:fontsdir=fonts:shaping=complex,'
     if options.get('watermark_enabled',True):
-        base += 'drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text=CLIXARENA:fontsize=h/44:fontcolor=white@0.55:x=w/136:y=h-th-h/38'
+        base += 'drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text=CINEASIA:fontsize=h/44:fontcolor=white@0.55:x=w/136:y=h-th-h/38'
     else:
         base=base.rstrip(',')
     text = any(options.get('parts', {'name': bool(logo_size), 'message': bool(logo_size)})[key] for key in ('name', 'message'))
