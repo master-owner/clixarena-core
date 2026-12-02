@@ -1,0 +1,79 @@
+{
+  "id": "tmdb-movie-1170608",
+  "tmdbId": 1170608,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "releaseDate": "2026-12-15",
+  "rating": "PG-13",
+  "imdbRating": 7.5,
+  "duration": "2h 30m",
+  "genres": [
+    "Sci-Fi",
+    "Adventure"
+  ],
+  "director": "Denis Villeneuve",
+  "cast": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson",
+    "Isaach de Bankolé",
+    "Charlotte Rampling",
+    "Anya Taylor-Joy"
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/oMAcqZReIpMm5SIH02bNuIdyIU0.png",
+  "invertLogo": false,
+  "trailerId": "uJqaGLmZpGo",
+  "sinhalaSubtitleStatus": "Upcoming",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"The epic conclusion.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 30m runtime • Post Production (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 0.0/10 across 0 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "caption": "Dune: Part Three — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
+      "caption": "Dune: Part Three — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg",
+      "caption": "Dune: Part Three — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg",
+      "caption": "Dune: Part Three — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "caption": "Dune: Part Three — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "caption": "Dune: Part Three — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 8710,
+  "updatedAt": "2026-12-02T10:31:10.322Z"
+}
