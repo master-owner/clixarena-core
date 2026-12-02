@@ -1,0 +1,214 @@
+{
+  "id": "tmdb-movie-19025",
+  "tmdbId": 19025,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Bhool Bhulaiyaa",
+  "year": 2007,
+  "releaseDate": "2007-10-12",
+  "rating": "PG-13",
+  "imdbRating": 6.8,
+  "duration": "2h 38m",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Thriller"
+  ],
+  "director": "Priyadarshan",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/durYQlaO6ZuQ0hLgIpuum0SAZTF.jpg",
+  "cast": [
+    "Akshay Kumar",
+    "Shiney Ahuja",
+    "Vidya Balan",
+    "Paresh Rawal",
+    "Ameesha Patel",
+    "Manoj Joshi",
+    "Rajpal Yadav",
+    "Asrani"
+  ],
+  "castMembers": [
+    {
+      "id": 35070,
+      "name": "Akshay Kumar",
+      "character": "Dr. Aditya 'Adi' Shrivastav",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg"
+    },
+    {
+      "id": 55064,
+      "name": "Shiney Ahuja",
+      "character": "Siddharth Chaturvedi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/w0HPmQoxelpCLqTxhlsEMAtPn5T.jpg"
+    },
+    {
+      "id": 35068,
+      "name": "Vidya Balan",
+      "character": "Avni S. Chaturvedi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/m4bnX5VQs2DfvQsLmfbKbBxUkC9.jpg"
+    },
+    {
+      "id": 85033,
+      "name": "Paresh Rawal",
+      "character": "Batukshankar Upadhyay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xFVHMvDC8s4Ab2sLXrdVxMxZ33b.jpg"
+    },
+    {
+      "id": 76450,
+      "name": "Ameesha Patel",
+      "character": "Radha Chaturvedi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/d6FmmnSylIxvmJezAJLkPpJ9z1t.jpg"
+    },
+    {
+      "id": 86018,
+      "name": "Manoj Joshi",
+      "character": "Badrinarayan 'Badri' Chaturvedi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/u7GllU8dO2bkAvRC0i8yszogYqY.jpg"
+    },
+    {
+      "id": 35756,
+      "name": "Rajpal Yadav",
+      "character": "Chhote Pandit",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/aJJAU9EPiiXRsWDuy60mXE8U6lT.jpg"
+    },
+    {
+      "id": 86019,
+      "name": "Asrani",
+      "character": "Murari",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zoZRnIHNkCRq4gKZGaQhbtPrIDj.jpg"
+    },
+    {
+      "id": 86227,
+      "name": "Rasika Joshi",
+      "character": "Janki Upadhyay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mJuTwcgYsZr6JZ62ji2wgM2tIow.jpg"
+    },
+    {
+      "id": 43413,
+      "name": "Vikram Gokhale",
+      "character": "Acharya Yagyaprakash Bharti",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/q66OaRjgOpR9LEZM4dCkgp23eeL.jpg"
+    },
+    {
+      "id": 1256435,
+      "name": "Jimit Trivedi",
+      "character": "Chandu Chaturvedi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vjjsY4dwmgF4ZbBji47XUDVmx73.jpg"
+    },
+    {
+      "id": 544988,
+      "name": "Vineeth Radhakrishnan",
+      "character": "Professor Sharad",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/dvni43nbWY6J6DPh4W6CyE5oiiW.jpg"
+    },
+    {
+      "id": 935916,
+      "name": "Kaveri Jha",
+      "character": "Girja Upadhyay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/r1CxBbrfBwtW1vC6nyZEB4Z0igY.jpg"
+    },
+    {
+      "id": 222272,
+      "name": "Tarina Patel",
+      "character": "Nandini Upadhyay"
+    },
+    {
+      "id": 1678464,
+      "name": "Farida Dadi",
+      "character": "Avni's grandmother",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uriqyktmJedfF7LHkiWhKh4IXe1.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 80387,
+      "name": "Priyadarshan",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/durYQlaO6ZuQ0hLgIpuum0SAZTF.jpg"
+    },
+    {
+      "id": 87713,
+      "name": "Neeraj Vora",
+      "role": "Screenplay",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/tvcSH69PvRjkRWSEDaiRechvlyo.jpg"
+    },
+    {
+      "id": 1156288,
+      "name": "Madhu Muttam",
+      "role": "Original Story"
+    },
+    {
+      "id": 71273,
+      "name": "Pritam Chakraborty",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zS8kE2DWQBTQ7ArSSZiWg0OTXvo.jpg"
+    },
+    {
+      "id": 419797,
+      "name": "S. Thirunavukkarasu",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/97vccC8q16roAQvWWcZDyXdJoW0.jpg"
+    },
+    {
+      "id": 83595,
+      "name": "Bhushan Kumar",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/luUFnGoGwjwZ5CHAePRIQpAwT5b.jpg"
+    },
+    {
+      "id": 1518186,
+      "name": "Kishan Kumar",
+      "role": "Producer"
+    }
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/r5p19XzY9g3j3whIXHGL1NKRTJf.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/yflnRLYid6ySzTaPzoZeZ7cpwkZ.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/b97bB1ph7t2kGt6pBMmiU7lwj07.png",
+  "invertLogo": false,
+  "trailerId": "ss-7iGf1xE8",
+  "sinhalaSubtitleStatus": "Available",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Enter at your own risk.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 38m runtime • Released (HI)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 6.8/10 across 238 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/yflnRLYid6ySzTaPzoZeZ7cpwkZ.jpg",
+      "caption": "Bhool Bhulaiyaa — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/yeAnnWYklEEXlkDIbP6gI0AQne5.jpg",
+      "caption": "Bhool Bhulaiyaa — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/3QO9abK49DVPQDYPSdGPROToKzs.jpg",
+      "caption": "Bhool Bhulaiyaa — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/k12DkLmZ6oZcW0QsWwwtxIpsQnh.jpg",
+      "caption": "Bhool Bhulaiyaa — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/r5p19XzY9g3j3whIXHGL1NKRTJf.jpg",
+      "caption": "Bhool Bhulaiyaa — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/qxQzavDrdBYGZVenGNHKXm6QLaL.jpg",
+      "caption": "Bhool Bhulaiyaa — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 222,
+  "updatedAt": "2026-12-02T10:46:16.271Z"
+}
