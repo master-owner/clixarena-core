@@ -15,6 +15,7 @@
     "Adventure"
   ],
   "director": "Joe Russo",
+  "directorProfileUrl": "https://image.tmdb.org/t/p/w185/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg",
   "cast": [
     "Robert Downey Jr.",
     "Chris Evans",
@@ -24,6 +25,166 @@
     "Anthony Mackie",
     "Florence Pugh",
     "Vanessa Kirby"
+  ],
+  "castMembers": [
+    {
+      "id": 3223,
+      "name": "Robert Downey Jr.",
+      "character": "Victor von Doom  / Doctor Doom",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+    },
+    {
+      "id": 16828,
+      "name": "Chris Evans",
+      "character": "Steve Rogers",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+    },
+    {
+      "id": 74568,
+      "name": "Chris Hemsworth",
+      "character": "Thor",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+    },
+    {
+      "id": 1253360,
+      "name": "Pedro Pascal",
+      "character": "Reed Richards / Mister Fantastic",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
+    },
+    {
+      "id": 22226,
+      "name": "Paul Rudd",
+      "character": "Scott Lang / Ant-Man",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+    },
+    {
+      "id": 53650,
+      "name": "Anthony Mackie",
+      "character": "Sam Wilson / Captain America",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+    },
+    {
+      "id": 1373737,
+      "name": "Florence Pugh",
+      "character": "Yelena Belova",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+    },
+    {
+      "id": 556356,
+      "name": "Vanessa Kirby",
+      "character": "Sue Storm / Invisible Woman",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/5fbvIkZ02RdcXfZHUUk4cQ9kILK.jpg"
+    },
+    {
+      "id": 21042,
+      "name": "Ebon Moss-Bachrach",
+      "character": "Ben Grimm / The Thing",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/xD8GVNayMpiTZxLfahy2DseYcQq.jpg"
+    },
+    {
+      "id": 986808,
+      "name": "Wyatt Russell",
+      "character": "John Walker",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+    },
+    {
+      "id": 38673,
+      "name": "Channing Tatum",
+      "character": "Gambit",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/uRpdedAXhbQdzNs3wHPImLpYV4g.jpg"
+    },
+    {
+      "id": 1489211,
+      "name": "Simu Liu",
+      "character": "Shaun / Shang-Chi",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cCx2OghLj9KN73oyRZe92i2p3Ih.jpg"
+    },
+    {
+      "id": 39459,
+      "name": "Hayley Atwell",
+      "character": "Peggy Carter",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg"
+    },
+    {
+      "id": 91606,
+      "name": "Tom Hiddleston",
+      "character": "Loki",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mclHxMm8aPlCPKptP67257F5GPo.jpg"
+    },
+    {
+      "id": 11006,
+      "name": "James Marsden",
+      "character": "Scott Summers / Cyclops",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+    },
+    {
+      "id": 1597365,
+      "name": "Joseph Quinn",
+      "character": "Johnny Storm / Human Torch",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+    }
+  ],
+  "staffMembers": [
+    {
+      "id": 19272,
+      "name": "Joe Russo",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
+    },
+    {
+      "id": 19271,
+      "name": "Anthony Russo",
+      "role": "Director",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/adZKicRealrYLH3iuXclnqUqX1O.jpg"
+    },
+    {
+      "id": 5552,
+      "name": "Stephen McFeely",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/hkn9D5L8TguJUmv8fXy5sHyMEtq.jpg"
+    },
+    {
+      "id": 2094567,
+      "name": "Michael Waldron",
+      "role": "Writer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/qkvvUM56eHF2FqQvlsXjN6VLwCS.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Alan Silvestri",
+      "role": "Original Music Composer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg"
+    },
+    {
+      "id": 9040,
+      "name": "Newton Thomas Sigel",
+      "role": "Director of Photography",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/lRpaXnvCCgMOZ2BBabDiqLHUkhu.jpg"
+    },
+    {
+      "id": 10876,
+      "name": "Callum McDougall",
+      "role": "Executive Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/fDewj8W4KUYiattX7DZQWXfdNjB.jpg"
+    },
+    {
+      "id": 10850,
+      "name": "Kevin Feige",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/cQJJ24S5gAIC21ewye4Zu1oJsIi.jpg"
+    },
+    {
+      "id": 1154553,
+      "name": "Jonathan Schwartz",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/vyp240KypKNXPbimx3vgUsJvYTj.jpg"
+    },
+    {
+      "id": 57027,
+      "name": "Louis D'Esposito",
+      "role": "Producer",
+      "profileUrl": "https://image.tmdb.org/t/p/w185/ewtzT2ZMIX2DNyGUUkHLn36fjgF.jpg"
+    }
   ],
   "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
   "backdropUrl": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
@@ -76,5 +237,5 @@
   "featured": false,
   "trending": false,
   "views": 31243,
-  "updatedAt": "2026-12-02T10:38:38.738Z"
+  "updatedAt": "2026-12-02T10:51:30.849Z"
 }
