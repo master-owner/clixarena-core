@@ -1,0 +1,80 @@
+{
+  "id": "tmdb-movie-1003596",
+  "tmdbId": 1003596,
+  "mediaType": "movie",
+  "type": "movie",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "releaseDate": "2026-12-16",
+  "rating": "PG-13",
+  "imdbRating": 7.5,
+  "duration": "2h 31m",
+  "genres": [
+    "Sci-Fi",
+    "Action",
+    "Adventure"
+  ],
+  "director": "Joe Russo",
+  "cast": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Paul Rudd",
+    "Anthony Mackie",
+    "Florence Pugh",
+    "Vanessa Kirby"
+  ],
+  "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+  "logoUrl": "https://image.tmdb.org/t/p/w500/ggTGX5lMwzoSbm2WmlAFBK0EQdO.png",
+  "invertLogo": false,
+  "trailerId": "Wb8Tq_HD4E8",
+  "sinhalaSubtitleStatus": "Upcoming",
+  "subtitleTranslator": "Team CineAsia",
+  "synopsis": "",
+  "highlights": [
+    {
+      "label": "Official Tagline",
+      "value": "\"Meet your doom.\""
+    },
+    {
+      "label": "Production Scope",
+      "value": "2h 31m runtime • Post Production (EN)."
+    },
+    {
+      "label": "Audience Reception",
+      "value": "Rated 0.0/10 across 0 verified TMDB community votes."
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://image.tmdb.org/t/p/original/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "caption": "Avengers: Doomsday — Scene Still 1"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+      "caption": "Avengers: Doomsday — Scene Still 2"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "caption": "Avengers: Doomsday — Scene Still 3"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "caption": "Avengers: Doomsday — Scene Still 4"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "caption": "Avengers: Doomsday — Official Theatrical Poster"
+    },
+    {
+      "url": "https://image.tmdb.org/t/p/w780/sKtKn660vapCgngdjj1f3mPZbnQ.jpg",
+      "caption": "Avengers: Doomsday — Alternate Poster 1"
+    }
+  ],
+  "featured": false,
+  "trending": false,
+  "views": 31243,
+  "updatedAt": "2026-12-02T10:38:38.738Z"
+}
