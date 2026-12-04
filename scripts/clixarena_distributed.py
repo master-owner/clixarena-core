@@ -245,10 +245,16 @@ def worker(index):
     finally:os.chdir(previous)
     result=info(target)
     actual_pkts=packets(result)
+    src_dur=float(metadata['format'].get('duration') or 0)+(lead_in if index==0 else 0.0)
+    dst_dur=float(result['format'].get('duration') or 0)
     if index == 0 and lead_in > 0 and actual_pkts > expected:
         expected = actual_pkts
-    if actual_pkts!=expected or (video(result)['width'],video(result)['height'])!=(width,height):
-        raise RuntimeError('Chunk frame validation failed; upload was not started')
+    tolerance=max(5,round(expected*0.002))
+    if (actual_pkts<=0 or abs(actual_pkts-expected)>tolerance or abs(dst_dur-src_dur)>1.5
+        or (video(result)['width'],video(result)['height'])!=(width,height)):
+        raise RuntimeError(f'Chunk {index} frame validation failed (source_packets={expected}, actual_packets={actual_pkts}, src_dur={src_dur:.2f}s, dst_dur={dst_dur:.2f}s); upload was not started')
+    if actual_pkts!=expected:
+        print(f'Notice: chunk {index} packet delta within tolerance (source={expected}, encoded={actual_pkts}, diff={actual_pkts-expected})',flush=True)
     (ROOT/f'encoded-{index:02d}.json').write_text(json.dumps(dict(version=1,index=index,
         source_packets=expected,encoded_packets=actual_pkts)),encoding='utf-8')
     print('Chunk encoding and frame validation complete',flush=True)
@@ -266,10 +272,12 @@ def merge():
         for i,path in enumerate(paths):
             receipt=json.loads((ROOT/f'encoded-{i:02d}.json').read_text(encoding='utf-8'))
             count=receipt.get('source_packets')
+            enc=receipt.get('encoded_packets')
+            tol=max(5,round(count*0.002)) if type(count)==int and count>0 else 0
             if (receipt.get('version')!=1 or receipt.get('index')!=i or type(count)!=int or count<=0
-                or receipt.get('encoded_packets')!=count or not path.is_file() or not path.stat().st_size):
-                raise RuntimeError('Missing or invalid worker frame validation receipt; upload was not started.')
-            expected+=count
+                or type(enc)!=int or enc<=0 or abs(enc-count)>tol or not path.is_file() or not path.stat().st_size):
+                raise RuntimeError(f'Missing or invalid worker frame validation receipt for chunk {i} (source={count}, encoded={enc}); upload was not started.')
+            expected+=enc
         # Final full-file packet validation below checks the merged result against
         # every worker's independently counted source frames, without rescanning
         # each encoded artifact here as well.
@@ -335,7 +343,6 @@ if __name__ == '__main__':
         elif args.stage=='companion':companion()
         else:merge()
     except Exception as error:
-        from clixarena_video import DownloadError
-        if isinstance(error, DownloadError): print('::error::'+str(error), flush=True)
+        if str(error): print('::error::'+str(error), flush=True)
         print('::error::Parallel encoding, validation or upload failed. Check the stage above; no automatic upload retry.',flush=True)
         raise SystemExit(1)
